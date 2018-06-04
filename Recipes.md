@@ -2,7 +2,7 @@
 
 ***
 
-### Here is your guide to the recipes of fidget spinners _(Changes May Occur)_ :
+## Here is your guide to the recipes of fidget spinners _(Changes May Occur)_ :
 
 ### ![](https://c-8oqtgrjgwu46x24f3w7r5n6yrca5mx2eenqwfhtqpvx2epgv.g00.gamepedia.com/g00/3_c-8vgttctkc.icogrgfkc.eqo_/c-8OQTGRJGWU46x24jvvrux3ax2fx2ff3w7r5n6yrca5m.enqwfhtqpv.pgvx2fvgttctkc_icogrgfkcx2ffx2ffhx2fYqqf.rpix3fx78gtukqpx3df55g7dd16gf9eg7cg62821c877842ffdx26k32e.octmx3dkocig_$/$/$/$/$) Wood(35) | ![](https://c-8oqtgrjgwu46x24f3w7r5n6yrca5mx2eenqwfhtqpvx2epgv.g00.gamepedia.com/g00/3_c-8vgttctkc.icogrgfkc.eqo_/c-8OQTGRJGWU46x24jvvrux3ax2fx2ff3w7r5n6yrca5m.enqwfhtqpv.pgvx2fvgttctkc_icogrgfkcx2f1x2f13x2fYqtm_Dgpej.rpix3fx78gtukqpx3dhd5gcg18gg74fgdc88353671527c3299x26k32e.octmx3dkocig_$/$/$/$/$) Work Bench = ![](https://github.com/MinnowTheFish/FidgetSpinners/blob/master/Items/Weapons/WoodSpinner.png?raw=true) Wood Spinner
 
